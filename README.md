@@ -2,25 +2,20 @@
 
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/aether-physics/aether?style=flat&label=Stars)](https://github.com/aether-physics/aether/stargazers)
+[![Stars](https://img.shields.io/github/stars/GC-WORK11/aether?style=flat&label=Stars)](https://github.com/GC-WORK11/aether/stargazers)
 
 Extract exact physics parameters — mass, friction, joint constraints — from any video of a mechanical system. No markers. No CAD. No manual calibration. Just AI watching movement and doing the math.
 
 ---
 
-## Watch AETHER in Action
+## Current state
 
-```
-[DEMO PLACEHOLDER: GIF showing a video of a mechanism on the left,
- morphing into a 3D digital twin simulation on the right.
+AETHER is an early research prototype, not a finished product. On four
+test motions with ground truth, extracted parameters are off by 1.4% to
+11.1%. The pipeline — video in, kinematic structure discovered, MuJoCo
+model out — runs end to end on the mechanisms it has been taught.
 
- Suggested content: AETHER processing a pendulum video →
- showing the discovered kinematic structure → running a
- MuJoCo simulation with extracted parameters.
- Duration: 15-20 seconds, loops seamlessly.]
-```
-
-**What you're seeing:** A single video input → discovered kinematic structure → running physics simulation you can interact with.
+An honest demo video will replace this section when the numbers earn it.
 
 ---
 
@@ -81,7 +76,7 @@ Step 3: Get Physics
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/aether-physics/aether.git
+git clone https://github.com/GC-WORK11/aether.git
 cd aether
 pip install -r requirements.txt
 
@@ -120,7 +115,7 @@ We welcome contributions from researchers and engineers.
 ### Development Setup
 
 ```bash
-git clone https://github.com/aether-physics/aether.git
+git clone https://github.com/GC-WORK11/aether.git
 cd aether
 
 # Create virtual environment
@@ -173,7 +168,7 @@ If AETHER contributes to your research, please cite:
   title = {AETHER: Physics Intelligence from Video},
   author = {AETHER Team},
   year = {2026},
-  url = {https://github.com/aether-physics/aether}
+  url = {https://github.com/GC-WORK11/aether}
 }
 ```
 
