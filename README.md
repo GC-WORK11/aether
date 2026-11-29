@@ -68,7 +68,7 @@ Step 3: Get Physics
 
 | **MEAN** | **0.3%** | - | **0.1%** | **0.0000m** | **99.8%** |
 
-*Benchmarks on synthetic trajectories with known ground truth. Real-world performance depends on video quality and occlusion.*
+*Benchmarks on synthetic trajectories with known ground truth — ideal tracking, ideal video. Read this table as the ceiling, not the promise: on real camera video of real motions, extracted parameters are currently off by 1.4% to 11.1% (see Current state above). A position RMSE of exactly zero means the replayed simulation matches the input trajectory; it is not an independent measurement.*
 
 ---
 
