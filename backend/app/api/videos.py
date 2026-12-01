@@ -2,7 +2,7 @@
 import uuid
 import shutil
 from pathlib import Path
-from fastapi import APIRouter, UploadFile, File
+from fastapi import APIRouter, HTTPException, UploadFile, File
 from pydantic import BaseModel
 
 from app.core.config import DATA_DIR
@@ -79,8 +79,8 @@ def _probe_video(path: Path) -> dict:
                 "height": stream.height,
                 "duration": float(container.duration / 1_000_000),
             }
-    except Exception:
-        return {}
-
-
-from fastapi import HTTPException
+    except Exception as exc:
+        raise HTTPException(
+            status_code=422,
+            detail=f"video unreadable or unsupported: {exc}",
+        ) from exc

@@ -143,7 +143,8 @@ def query(query_text: str, top_k: int = 8, category: str | None = None) -> list[
             include=["documents", "metadatas", "distances"],
         )
     except Exception:
-        return []
+        log.exception("knowledge query failed — refusing to answer with silent empty context")
+        raise
 
     chunks = []
     if results and results.get("documents") and results["documents"][0]:
